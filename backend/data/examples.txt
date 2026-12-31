@@ -1,0 +1,163 @@
+# Category | priority (L/M/H) | sentiment (+/0/-) | message
+[Billing]
+H|-|My card was charged twice for the same subscription and I need the extra amount refunded immediately.
+H|-|There is an unauthorized charge on my credit card. Please investigate quickly.
+H|-|Payment was deducted but my order was not confirmed. I need this resolved.
+H|-|The payment gateway keeps rejecting every card and checkout is completely blocked.
+H|-|I was billed after cancelling my plan and the unexpected charge is causing problems.
+H|-|Our company's renewal payment failed and all paid features are now unavailable.
+M|-|I have been waiting a week for my refund and still have no update.
+M|-|The discount code was accepted but the invoice shows the full price.
+M|-|The invoice has the wrong tax number. Please correct the billing details.
+M|-|I tried to apply a coupon and now the subscription price looks incorrect.
+M|-|I am unhappy with the extra processing fee on my last bill.
+M|0|Can you change my monthly billing cycle to annual billing?
+M|0|Please help me update the payment method before my next renewal.
+M|0|I would like to request a refund for an accidental purchase.
+M|0|Could you explain the difference between the two charges on my statement?
+M|0|My payment is still pending. Can you check the transaction reference?
+L|0|Where can I download the receipt for last month's payment?
+L|0|What payment methods are supported for the premium plan?
+L|0|How does your free trial convert to a paid subscription?
+L|0|Please send me a copy of my invoice for accounting purposes.
+L|0|Is there a student discount for the annual subscription?
+L|0|Can I see the pricing breakdown before I upgrade?
+L|+|Thanks for making the refund so easy. Could you send the confirmation?
+L|+|The new billing page is great. Where do I find saved invoices?
+L|+|I appreciate your transparent pricing and would like to renew early.
+L|+|The payment worked perfectly today, thank you for the assistance.
+[Technical]
+H|-|The application is completely down and none of our users can load the dashboard.
+H|-|I keep getting a server error in production and critical operations have stopped.
+H|-|Every request to the API returns status 500. This is blocking our entire workflow.
+H|-|The website crashes whenever I submit a form and I have lost important work.
+H|-|The database connection failed and the service is unavailable to our team.
+H|-|A software update broke all of our integrations. Please fix the outage urgently.
+M|-|The dashboard loads very slowly and filters take several seconds to respond.
+M|-|I cannot upload a CSV file because the application gives an unexpected error.
+M|-|The search results are blank even though there should be matching records.
+M|-|The mobile app keeps closing when I open the settings screen.
+M|-|Some notifications never arrive after the latest release.
+M|-|The export button produces an empty report although the chart has data.
+M|0|How can I configure the API authentication header?
+M|0|Could you help debug a conflict between the browser extension and the app?
+M|0|I need guidance connecting the webhook to our internal system.
+M|0|The integration test is returning a 403 response. What should I check?
+L|0|Which web browsers and operating systems are officially supported?
+L|0|How do I enable dark mode in the application preferences?
+L|0|Is there documentation for the public API?
+L|0|Where can I find the latest release notes and version number?
+L|0|Can I customize the dashboard widget layout?
+L|0|How do I export logs for debugging a minor interface issue?
+L|+|The app update fixed the loading lag, thanks for the quick patch.
+L|+|Your API examples are very helpful and the integration now works.
+L|+|I love the performance of the new dashboard and its filters.
+L|+|The software is running smoothly after the installation guidance.
+[Account]
+H|-|Someone hacked my account and changed the recovery email. I need help securing it now.
+H|-|My account has been locked and I cannot access critical work files.
+H|-|The password reset link never arrives and I am locked out of the administrator account.
+H|-|I see suspicious sign-in activity and need all unknown sessions revoked urgently.
+H|-|Our team members lost access to their workspaces after a permissions change.
+H|-|Two-factor authentication is blocking my login and I cannot recover my account.
+M|-|I cannot change my profile picture because account settings return an error.
+M|-|The verification code expires before I can enter it.
+M|-|I requested a username change but my old name still appears everywhere.
+M|-|My team invitation link is invalid and the new employee cannot join.
+M|-|I keep receiving password reset messages I did not request.
+M|0|Please help me transfer ownership of the workspace to another admin.
+M|0|I would like to change the email address linked to my profile.
+M|0|Can you help me merge duplicate accounts created with different emails?
+M|0|I need to reset my password because I have forgotten it.
+M|0|How do I grant a colleague read-only access to my account?
+L|0|Where do I update my account timezone and preferred language?
+L|0|How can I enable two-factor authentication on my profile?
+L|0|What information is required to create a new user account?
+L|0|Can I change my display name without changing my username?
+L|0|Where can I view active devices connected to my profile?
+L|0|How do I adjust account notification preferences?
+L|+|Thank you for helping me recover my account. Everything works now.
+L|+|The new profile settings are much easier to use.
+L|+|I appreciate how simple the login and account registration are.
+L|+|The team invitation worked on the first try, excellent experience.
+[Orders]
+H|-|My package was marked delivered but never arrived and the item is expensive.
+H|-|The urgent order is missing from my purchase history even though it was confirmed.
+H|-|I received a damaged item that cannot be used. I need a replacement right away.
+H|-|The delivery went to the wrong address and contains urgently needed equipment.
+H|-|My express delivery is a week overdue and I need the product for an event tomorrow.
+H|-|I received an entirely different product from the one I ordered.
+M|-|The shipment has been stuck in transit for several days with no tracking update.
+M|-|The delivery box arrived with one accessory missing.
+M|-|I ordered the wrong size and cannot find a way to exchange it.
+M|-|The return pickup was scheduled but nobody arrived.
+M|-|The tracking link in my shipment email is not working.
+M|0|Can you change the shipping address before the package leaves the warehouse?
+M|0|I would like to cancel my order before it is shipped.
+M|0|Please arrange a return for an unopened item.
+M|0|Can you confirm the expected delivery date for my purchase?
+M|0|How can I combine two recent orders into one shipment?
+L|0|Where can I check the status of my order?
+L|0|What is your standard delivery policy for international orders?
+L|0|Is gift wrapping available for this product?
+L|0|How long is the normal product return window?
+L|0|Can I collect an online order in person?
+L|0|Do you offer tracking numbers for all shipments?
+L|+|My package arrived ahead of schedule and in perfect condition.
+L|+|The exchange process was smooth and the replacement fits perfectly.
+L|+|Thank you for the quick delivery and careful packaging.
+L|+|The order tracking experience was excellent and very accurate.
+[Feedback]
+H|-|A recent redesign removed the accessibility features I depend on, making the service unusable.
+H|-|Your repeated failure to respond to complaints is causing our business serious problems.
+H|-|The new mandatory workflow prevents our whole team from completing daily tasks.
+H|-|The product instructions contain a serious mistake that could cause customers to lose their work.
+H|-|An accessibility issue makes it impossible for screen reader users to complete the main process.
+H|-|I have reported a severe usability problem repeatedly and the support experience is unacceptable.
+M|-|The latest design is confusing and it takes too many clicks to find simple options.
+M|-|I am disappointed that the requested accessibility improvement was not included.
+M|-|The tutorial is outdated and does not match the current user interface.
+M|-|The new onboarding experience feels complicated and frustrating.
+M|-|There are too many marketing notifications and the experience is annoying.
+M|0|Please consider adding keyboard shortcuts to the editor.
+M|0|I would like to suggest a feature for scheduled report delivery.
+M|0|Could the next update include better accessibility and larger text?
+M|0|It would be useful to have customizable notification categories.
+M|0|I have an idea for improving the search experience on the dashboard.
+L|0|Where can I submit a feature request or product suggestion?
+L|0|Is there a public roadmap for future product improvements?
+L|0|Can I join a beta program to give feedback on upcoming features?
+L|0|What is the best way to share a usability suggestion?
+L|0|Do you run periodic customer satisfaction surveys?
+L|0|Can I vote for a feature on your community board?
+L|+|Your support team has been wonderful and I wanted to say thank you.
+L|+|I really enjoy the new interface and it is much easier to navigate.
+L|+|The latest feature has made my daily work far more convenient.
+L|+|Excellent product and helpful staff. Keep up the great work!
+[General]
+H|-|I have an urgent query about your company services and need an immediate callback for a business emergency.
+H|-|I have tried contacting your support team all day about a serious unresolved issue.
+H|-|Our organization needs urgent assistance with a service disruption and no one has replied.
+H|-|The contact form is not accepting my inquiry about a time-sensitive critical problem.
+H|-|I need immediate assistance from a supervisor because the existing complaint is unresolved.
+H|-|Our business has a critical deadline and the support hotline has been unreachable all morning.
+M|-|I sent an inquiry last week but still have not received a reply.
+M|-|The information in your help center is confusing and I need someone to clarify it.
+M|-|I cannot find the correct contact channel for my organization.
+M|-|The support chat closed before my question was answered.
+M|-|The contact page lists an outdated office address.
+M|0|Please connect me with a sales representative to discuss enterprise services.
+M|0|I would like to arrange a demonstration of your product for my team.
+M|0|Can someone explain your partnership application procedure?
+M|0|I need a copy of your privacy policy for our internal review.
+M|0|Could you tell me which services are available in our region?
+L|0|What are your customer support opening hours?
+L|0|Where can I find the phone number for your customer service team?
+L|0|Do you offer live chat support on weekends?
+L|0|How can I subscribe to your company newsletter?
+L|0|Where is your head office located?
+L|0|Can you send a general brochure about your services?
+L|+|Thank you for answering my inquiry so promptly.
+L|+|The help center answered all my questions. Very useful information.
+L|+|I had a great conversation with the sales team today.
+L|+|I appreciate how friendly and responsive your customer service is.

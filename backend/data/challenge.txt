@@ -1,0 +1,79 @@
+# Additional synthetic test only. Each case is written separately from the augmentation templates.
+[Billing]
+H|-|There are two debits of Rs 999 for just one renewal, and I am furious about it.
+H|0|We need a payment trace today or the whole clinic loses its plan tonight.
+H|-|An unknown merchant payment appeared under your name. Freeze it, this is alarming!
+M|0|Please move the remaining credit on my old plan to my business subscription.
+M|-|The balance on the bill is off by a few rupees again, which is irritating.
+M|0|Could the finance desk check whether my refund has been processed yet?
+M|-|I was promised free shipping but you have added freight charges. Disappointing.
+L|0|Do you take UPI as well as cards?
+L|+|Nice work on the new checkout page. The price details are clear now.
+L|0|When will the next receipt be generated?
+L|+|Thank you, the money came back to my bank this morning.
+L|0|Is VAT already included in the amount you quote?
+[Technical]
+H|-|Since the patch, every single workstation freezes on launch. We are at a standstill.
+H|-|The site is down for all our customers. What a nightmare!
+H|0|Please treat this as urgent. Our production API now returns 502 for every request.
+M|-|I can use the app on my phone but the tablet version glitches constantly.
+M|0|I need help setting the callback URL for an integration.
+M|-|Nothing happens when I hit print. This bug is getting really annoying.
+M|0|Can somebody walk me through the JSON import?
+L|0|Is there an Android version of this software?
+L|+|The speed of the latest build is fantastic.
+L|0|Which file types does the uploader accept?
+L|+|Those connection instructions worked like a charm, thank you.
+L|0|Are API examples available in Python?
+[Account]
+H|-|Someone else now controls my login and I am terrified they will read my messages.
+H|-|My admin profile has been disabled. I cannot get in at all and payroll is due now.
+H|0|Revoke the access token for my stolen phone immediately, please.
+M|0|Can my assistant become an editor instead of a viewer?
+M|-|Annoyed that my email verification keeps failing even with a new OTP.
+M|0|Could you link my current profile to my new phone number?
+M|-|It is irritating that my avatar keeps reverting to the old photo.
+L|0|Where do I see the list of members in a workspace?
+L|+|Setting up my new user profile was refreshingly easy.
+L|0|How many characters must a password have?
+L|+|Lovely, I can log in normally now. Thanks!
+L|0|Do I need a separate login for each device?
+[Orders]
+H|-|A stranger signed for my parcel and I have no idea where it is. This is awful.
+H|-|The monitor arrived shattered. I need another one before tomorrow's opening.
+H|0|Please stop the courier immediately. This consignment is going to the old office.
+M|0|Can we reschedule the pickup for Thursday afternoon?
+M|-|The shoes in my box are the wrong colour and I am really disappointed.
+M|0|I want to send two of the five items back for exchange.
+M|-|No movement on the tracker since Friday. Getting fed up with this delay.
+L|0|Do you ship to rural addresses?
+L|+|The courier was polite and my order arrived early. Great job.
+L|0|How many days do we get to return a jacket?
+L|+|Your packing was excellent. Everything reached us intact.
+L|0|Is store collection an option when I buy online?
+[Feedback]
+H|-|The flashing animations make your redesign impossible to use safely. Please fix this immediately.
+H|0|We urgently need an accessibility option. The new layout blocks our entire team.
+H|-|The new mandatory survey prevents every customer from continuing. This is unacceptable!
+M|0|Would you consider adding a compact view for small screens?
+M|-|The new menu makes little sense and is really frustrating to navigate.
+M|0|My suggestion is to let users reorder the tabs.
+M|-|The tutorial feels rushed and left me more confused than before.
+L|0|Is there a way to vote for enhancement ideas?
+L|+|The redesigned sidebar is delightful and much easier to read.
+L|0|Where do I post suggestions for next year's roadmap?
+L|+|I just wanted to compliment your designers on the clean layout.
+L|0|Are you collecting comments on the beta release?
+[General]
+H|-|The helpline keeps disconnecting during an emergency and nobody will call back. Terrible service.
+H|0|Our contract deadline is in one hour. Please put me through to the duty manager immediately.
+H|-|I've tried every contact number and our entire operation is waiting. This is ridiculous.
+M|0|Can an agent arrange a sales call with our procurement team next week?
+M|-|It has been days since I emailed customer care and the silence is frustrating.
+M|0|Please send me the terms for a reseller partnership.
+M|-|Your contact directory is painfully outdated and lists numbers that no longer work.
+L|0|Are the offices open on public holidays?
+L|+|Your representative answered all our questions brilliantly today.
+L|0|Do the staff speak Kannada?
+L|+|Many thanks for such courteous customer service.
+L|0|Where is the closest service centre listed?

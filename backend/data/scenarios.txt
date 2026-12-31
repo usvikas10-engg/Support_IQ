@@ -1,0 +1,187 @@
+# Each category has 10 High, 10 Medium and 10 Low request cores. Tone is varied by the training generator.
+[Billing]
+H|I have been charged twice for my order
+H|My debit card shows a transaction I never made
+H|The payment went through but the order failed
+H|I was charged for a cancelled membership
+H|The bank deducted the amount twice at checkout
+H|The payment outage has stopped our entire shop
+H|All subscription renewals are failing across our company
+H|There is a fraudulent credit card transaction
+H|The balance disappeared after my last payment
+H|My subscription will expire today because of a declined transaction
+M|I need a refund on last month's purchase
+M|I need help correcting my invoice
+M|Please check the status of the credit on my bill
+M|The promo discount was left off my receipt
+M|Please update my card details for renewal
+M|I need to switch my subscription plan
+M|My refund is taking longer than expected
+M|The tax on our latest bill needs adjustment
+M|I have a question about an extra fee on my statement
+M|Please check the payment reference on my transaction
+L|What payment options do you accept?
+L|Can you explain the pricing for monthly plans?
+L|Where can I see a paid invoice?
+L|Is there a free trial before the first charge?
+L|How can I get a copy of my tax receipt?
+L|Do you support UPI payments?
+L|Is an annual subscription cheaper?
+L|What does a premium membership cost?
+L|Can I pay for the service with a prepaid card?
+L|Are there any discounts for students?
+[Technical]
+H|Our production server is down
+H|Everyone gets an error on startup and the app crashes
+H|The website is completely unavailable
+H|Every API call is failing in production
+H|All of our saved project files disappeared after the update
+H|There is a database outage across every workspace
+H|The software freezes on every computer
+H|A critical bug has broken our entire workflow
+H|We are losing data every time the application restarts
+H|The integration stopped working for all our customers
+M|The dashboard crashes when I select a custom filter
+M|I need assistance with configuring an API key
+M|File uploads often fail in the browser
+M|Some pages take forever to load
+M|I need help with my webhook configuration
+M|The desktop application does not sync new entries
+M|The search function shows incorrect results
+M|The export button is not working
+M|Some icons are missing on my Android screen
+M|Please investigate this error on the settings page
+L|Is the software compatible with Windows?
+L|How do I enable the offline mode?
+L|Where can I read the developer documentation?
+L|Does the app support tablets?
+L|Which browsers can run the latest release?
+L|What is the maximum upload size?
+L|How can I see the app version?
+L|Where can I learn about the new API?
+L|Do you publish a list of fixed bugs?
+L|Can I install the application on a Mac?
+[Account]
+H|My login has been hacked
+H|I am completely locked out of my admin account
+H|Someone changed the email on my account without permission
+H|My profile has been compromised
+H|We lost access to all team accounts
+H|There is a suspicious sign in from another country
+H|I cannot log in to my work account at all
+H|The password reset is broken and nobody can sign in
+H|Our administrator account is blocked
+H|Somebody stole my phone and has access to my account
+M|I need help changing my account password
+M|Please add a new user to our workspace
+M|I would like to change my profile name
+M|I need to update the email address on my account
+M|The OTP to verify my mobile number has expired
+M|The team invitation is not going through
+M|Please remove my old profile photo
+M|I need help with the login verification process
+M|I forgot the password to my personal account
+M|Can you adjust the permissions for my teammate?
+L|How do I set up a new user profile?
+L|What are the password rules?
+L|Where do I enable two factor authentication?
+L|Can I use the same username on multiple devices?
+L|Where can I find my security and privacy settings?
+L|How long does a login session last?
+L|Is it possible to add a second account owner?
+L|How do I view the activity on my account?
+L|Which personal details are visible on my profile?
+L|Can new team members choose their own sign in method?
+[Orders]
+H|The courier lost a high value package
+H|A damaged product was delivered and I cannot use it
+H|I was sent the wrong item for an event happening today
+H|The parcel is marked as delivered but it never came
+H|The shipment is heading to the wrong address
+H|The order arrived broken beyond repair
+H|My express delivery failed and the deadline is today
+H|The order disappeared from the tracking system
+H|I received someone else's package
+H|Our entire shipment of essential equipment is missing
+M|My delivery is three days late
+M|I need to exchange this item for a larger size
+M|The return pickup has been delayed
+M|Please confirm when my order will be shipped
+M|I need to change the delivery date
+M|Please cancel the order before dispatch
+M|The tracking number shows no updates
+M|An accessory is missing from my package
+M|I need help with the shipping address
+M|I want to return this product
+L|How do I track my package?
+L|Do you deliver internationally?
+L|How many days does standard shipping take?
+L|How can I see the order status?
+L|Where is the return policy?
+L|Is a signature needed for delivery?
+L|Can I pick up my parcel at a store?
+L|What delivery options are available?
+L|Does the product come in a gift box?
+L|Do weekend orders ship on Mondays?
+[Feedback]
+H|An accessibility problem in the new design prevents everyone from continuing
+H|The mandatory feedback form blocks our entire team
+H|Your tutorial recommends a step that causes data loss
+H|The redesign has made navigation completely unusable for screen readers
+H|The accessibility change is stopping our team from working
+H|The new design hides a critical safety warning
+H|A mistake in the user guide has halted our staff training
+H|The redesigned menu prevents all keyboard users from proceeding
+H|The new onboarding flow makes it impossible to finish registration
+H|Our entire department needs a critical accessibility improvement
+M|Please add an option to rearrange the dashboard
+M|I want to suggest a feature for quicker navigation
+M|I would like to see a better multilingual interface
+M|The new layout needs more contrast
+M|Could you improve the documentation for beginners?
+M|The latest design needs some adjustments
+M|My suggestion is to add a keyboard shortcut
+M|Can you make the welcome tutorial easier to follow?
+M|Consider adding a reminder feature to the product
+M|I would prefer more flexibility in the menu design
+L|Where can I share product feedback?
+L|Is there a feature request forum?
+L|Can I vote on future improvements?
+L|Where do you collect customer suggestions?
+L|How do I join your design review group?
+L|Are product surveys available?
+L|Do you have a public roadmap?
+L|How can I leave a review for the team?
+L|Can I give feedback on the latest redesign?
+L|Is there a place to discuss new feature ideas?
+[General]
+H|I need the emergency helpline right now
+H|Your customer service team has not responded to a business emergency
+H|I need to speak to your supervisor before today's critical deadline
+H|Nobody is picking up the hotline during a major incident
+H|We have a critical issue and need an immediate callback
+H|I need the duty manager to contact us within an hour
+H|Our whole company is blocked waiting for assistance from your office
+H|The emergency contact number is disconnected
+H|A major incident requires immediate escalation to customer care
+H|Our deadline is today and the sales team is unreachable
+M|I need to schedule a meeting with a sales representative
+M|Please get someone from customer care to call me
+M|I am waiting on a response to my inquiry
+M|Can you arrange a product demonstration for my company?
+M|Please help me complete a partnership application
+M|I need assistance understanding your privacy policy
+M|Could a service agent follow up on my earlier question?
+M|I would like a quote for enterprise services
+M|Please connect me with your business development team
+M|I need information about becoming a reseller
+L|What are your working hours?
+L|How can I contact the office?
+L|Do you have a support number?
+L|Is live chat available on Sundays?
+L|Where can I get a company brochure?
+L|Which languages does customer care support?
+L|How do I subscribe to the newsletter?
+L|Where is your nearest branch?
+L|Is your help desk open overnight?
+L|Do you offer student training sessions?
