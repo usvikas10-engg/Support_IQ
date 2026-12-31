@@ -1,17 +1,40 @@
 # SupportIQ
 
-SupportIQ helps a support agent decide which team should handle a ticket and how quickly it needs attention. It predicts the category, priority and sentiment of an English message. The agent can correct each prediction before saving the ticket.
+SupportIQ helps support agents triage incoming requests. Three local classifiers suggest a category, priority and sentiment. The agent can change any label, review a suggested reply and track the ticket through resolution.
 
 **React · Tailwind CSS · FastAPI · SQLite · scikit-learn**
+
+[Run locally](#run-locally) · [Try a ticket](#try-a-ticket) · [Model evaluation](#dataset-and-model-evaluation) · [Run tests](#run-automated-tests)
+
+![SupportIQ overview showing 22 fictional tickets, seven days of activity and six support categories](screenshots/dashboard.png)
 
 ## Try a ticket
 
 1. Select **New ticket** and choose **Duplicate payment**.
-2. Click **Analyze ticket** to see the predicted labels, model scores, assigned team and suggested reply. The reply comes from a template that the agent can review.
-3. Choose **Save ticket**, mark it **Resolved** and check how the dashboard changes.
-4. Open **Model insights** to compare the two model versions and inspect mistakes in the confusion matrix.
+2. Click **Analyze ticket**. The sample message describes an urgent refund request. SupportIQ suggests **Billing**, **High** priority and **Negative** sentiment.
+3. Review the labels and reply template. Choose **Save ticket**, mark it **Resolved** and check how the dashboard changes.
 
-The dashboard shows seven days of activity and a breakdown by category. The ticket list supports search, filters and CSV export. The first launch creates 22 fictional tickets for the demo.
+![The duplicate payment example with editable labels, model scores and a suggested reply for Billing Support](screenshots/classifier.png)
+
+<details>
+<summary><strong>Analytics</strong> · View workload and customer sentiment in dark mode</summary>
+
+In this sample queue, 11 of 22 tickets are resolved and four high-priority requests remain active. The ticket list supports search, filters and CSV export.
+
+![Dark mode analytics showing resolution rate, active requests, priority and sentiment](screenshots/analytics.png)
+
+</details>
+
+<details>
+<summary><strong>Model insights</strong> · Compare versions and inspect classification errors</summary>
+
+The priority classifier correctly labeled 34 of 39 synthetic validation tickets. The confusion matrix shows that two low-priority tickets were labeled high. An agent can correct those labels before saving.
+
+![Validation results for category, priority and sentiment with a priority confusion matrix for 39 synthetic tickets](screenshots/model-insights.png)
+
+</details>
+
+All screenshots use fictional demo tickets. The first launch creates 22 tickets in a local database.
 
 ## Run locally
 
@@ -66,7 +89,7 @@ The updated pipeline combines word and character TF-IDF with domain vocabulary c
 - **Original** reproduces the original 117/39 category-stratified split, seed 42. The v1 baseline uses the original 117 examples. Version 2 fits its vocabulary, category and priority models with 117 originals plus 2,160 generated variants. The same 39 tickets score both versions.
 - **Extra** uses 72 separately written synthetic cases that never enter training. The v1 baseline uses all 156 originals. The deployed v2 classifiers have access to the 156 originals and the training-only variants.
 - **Sentiment** uses only the individually written labels with the shared v2 feature vocabulary. In development, repeated tone phrases reduced accuracy. Four-fold checks on the 117 original training examples favoured excluding generated sentiment labels.
-- **Limitations** Both comparisons were inspected during development. The extra cases are from the same authoring process and both sets are small. The scores describe only these synthetic examples. Similar vocabulary can make classification easier. Model scores are uncalibrated. Human review remains important.
+- **Limitations** — Both comparisons were inspected during development. The extra cases are from the same authoring process and both sets are small. The scores describe only these synthetic examples. Similar vocabulary can make classification easier. Model scores are uncalibrated. Human review remains important.
 
 | Task | v1 original | v2 original | v1 extra | v2 extra |
 |---|---:|---:|---:|---:|
@@ -74,7 +97,7 @@ The updated pipeline combines word and character TF-IDF with domain vocabulary c
 | Priority | 23/39 | 34/39 | 54/72 | 56/72 |
 | Sentiment | 31/39 | 35/39 | 56/72 | 56/72 |
 
-These are observed results on Python 3.12 and scikit-learn 1.10.0. The dashboard computes the metrics on the installed version. Results may differ. The confusion matrix counts examples by actual label (row) and predicted label (column). Macro F1 gives each class equal weight.
+These counts were reproduced with Python 3.12 and scikit-learn 1.8.0. The dashboard computes the metrics on the installed version. Results may differ. The confusion matrix counts examples by actual label (row) and predicted label (column). Macro F1 gives each class equal weight.
 
 ## Edit the frontend
 
